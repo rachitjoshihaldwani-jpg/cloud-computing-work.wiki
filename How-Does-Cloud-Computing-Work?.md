@@ -103,3 +103,11 @@ These data centers provide the physical foundation for cloud services.
 
 Users generally do not need to know where the physical servers are located because they interact with the cloud service through a network.
 
+**Conclusion**
+
+Cloud computing works by providing computing resources and applications through a network. Instead of requiring the user's device to perform every computing task locally, cloud infrastructure can handle processing, storage, networking, and application workloads on remote servers.
+
+Technologies such as virtualization, data-center infrastructure, networking, automated resource management, and cloud service models make this approach possible.
+
+As a result, cloud computing has become an important part of modern IT infrastructure, supporting everything from personal applications to large-scale enterprise systems.
+
